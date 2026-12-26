@@ -17,6 +17,6 @@ Start the admin app from a separate terminal:
 
 ```sh
 cd admin
-npm install
+npm ci
 npm run dev -- --port 3001
 ```
